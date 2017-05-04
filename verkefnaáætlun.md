@@ -1,0 +1,1 @@
+Ég og hann sæþór slpituðum verkefnum saman ég tók heimasíðuna,skyrim og oblivion hann tók hitt við unnum um kvöldin þegar við vorum að spila saman tölvuleiki við erum búnir að standa okkur báðir prýðilega í þessu verkefni og svo var líka bara gaman að veraa með eh sem þú þekkir takk fyrir mig
